@@ -359,49 +359,96 @@ header.shrink .nav-links a {
 /* CARD */
 
 .about-card {
+
+    position: relative;
+
+    overflow: hidden;
+
     flex: 1;
-    min-width: 250px;  
+    min-width: 250px;
 
     padding: 30px;
 
     border-radius: 28px;
 
-    background: rgba(255, 255, 255, 0.04);
+    min-height: 320px;
 
-    backdrop-filter: blur(12px);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+
+    background-size: cover;
+    background-position: center;
 
     border: 1px solid rgba(255, 255, 255, 0.05);
 
     transition: 0.4s ease;
 }
 
-/* HOVER */
-
 .about-card:hover {
 
-    transform: translateY(-8px);
+    transform:
+        translateY(-10px)
+        scale(1.02);
 
-    background: rgba(183, 223, 255, 0.08);
+    border: 1px solid rgba(183, 223, 255, 0.15);
 
-    border: 1px solid rgba(183, 223, 255, 0.12);
+    box-shadow:
+        0 15px 40px rgba(0, 0, 0, 0.35);
+}
+
+/* OVERLAY */
+
+.about-card::before {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background:
+        linear-gradient(
+            to top,
+            rgba(0, 0, 0, 0.82),
+            rgba(0, 0, 0, 0.25)
+        );
+
+    z-index: 1;
 }
 
 /* TITULO CARD */
 
-.about-card h3 {
-    margin-bottom: 15px;
+.about-card h3,
+.about-card p {
 
-    font-size: 1.4rem;
+    position: relative;
 
-    color: #b7dfff;
+    z-index: 2;
 }
 
-/* TEXTO CARD */
+/* DESIGN */
 
-.about-card p {
-    color: #cfcfcf;
+.design-card {
 
-    line-height: 1.7;
+    background-image:
+        url('../img/img-design.jpeg');
+}
+
+/* ILUSTRAÇÃO */
+
+.illustration-card {
+
+    background-image:
+        url('../img/img-ilustracao.jpeg');
+}
+
+/* MINIMALISMO */
+
+.minimal-card {
+
+    background-image:
+        url('../img/img-minimalismo.jpeg');
 }
 
 /* =========================
