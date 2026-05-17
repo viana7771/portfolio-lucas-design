@@ -1,0 +1,623 @@
+/* RESET CSS */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+
+    background-image:
+        linear-gradient(
+            rgba(10, 10, 10, 0.82),
+            rgba(10, 10, 10, 0.88)
+        ),
+        url('../img/background.jpg');
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+
+    color: white;
+
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* =========================
+   HEADER / NAVBAR
+========================= */
+
+/* =========================
+   FLOATING NAVBAR
+========================= */
+
+header {
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+
+    position: fixed;
+
+    top: 20px;
+    left: 0;
+
+    z-index: 1000;
+}
+
+/* CAIXA PRINCIPAL */
+
+.navbar {
+    width: fit-content;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 40px;
+
+    padding: 14px 24px;
+
+    border-radius: 999px;
+
+    background: rgba(15, 15, 15, 0.55);
+
+    backdrop-filter: blur(14px);
+
+    -webkit-backdrop-filter: blur(14px);
+
+    border: 1px solid rgba(255, 255, 255, 0.06);
+
+    box-shadow:
+        0 8px 30px rgba(0, 0, 0, 0.20);
+}
+
+/* LINKS */
+
+.nav-links {
+    display: flex;
+    gap: 10px;
+}
+
+/* BOTÕES */
+
+.nav-links a {
+    padding: 10px 18px;
+
+    border-radius: 999px;
+
+    color: rgba(220, 239, 255, 0.88);
+
+    transition: 0.3s ease;
+}
+
+/* HOVER */
+
+.nav-links a:hover {
+    background-color: rgba(183, 223, 255, 0.12);
+
+    color: white;
+
+    transform: translateY(-2px);
+}
+
+section {
+    min-height: 100vh;
+    padding: 140px 8%;
+}
+
+/* TRANSIÇÕES SUAVES */
+
+header,
+.navbar,
+.nav-links a {
+    transition:
+        all 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* =========================
+   NAVBAR AO SCROLL
+========================= */
+
+header.shrink {
+    top: 14px;
+}
+
+header.shrink .navbar {
+
+    padding: 10px 14px;
+
+    background: rgba(10, 10, 10, 0.65);
+
+    border: 1px solid rgba(255, 255, 255, 0.08);
+
+    box-shadow:
+        0 10px 35px rgba(0, 0, 0, 0.25);
+}
+
+header.shrink .nav-links a {
+    padding: 8px 15px;
+
+    font-size: 0.90rem;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+#home {
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 60px;
+
+    padding: 0 8%;
+
+    padding-top: 120px;
+}
+
+/* ESQUERDA */
+
+.hero-left {
+    display: flex;
+    flex-direction: column;
+}
+
+/* FOTO */
+
+.hero-photo {
+
+    width: 140px;
+    height: 140px;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    margin-bottom: 35px;
+
+    border: 2px solid rgba(183, 223, 255, 0.15);
+
+    box-shadow:
+        0 0 30px rgba(183, 223, 255, 0.08);
+}
+
+/* NOME */
+
+.hero-content h1 {
+
+    font-size: clamp(4rem, 7vw, 8rem);
+
+    line-height: 0.9;
+
+    font-weight: 700;
+
+    letter-spacing: -5px;
+
+    text-transform: uppercase;
+}
+
+/* FRASE */
+
+.hero-content p {
+
+    margin-top: 25px;
+
+    font-family: "Cormorant Garamond", serif;
+
+    font-size: clamp(1.8rem, 2vw, 2.8rem);
+
+    font-style: italic;
+
+    color: #b7dfff;
+}
+/* STACK */
+
+/* STACK */
+
+.hero-stack {
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 22px;
+
+    align-items: center;
+}
+
+/* LOGOS */
+
+.hero-stack img {
+
+    width: 34px;
+
+    opacity: 0.5;
+
+    transition:
+        transform 0.3s ease,
+        opacity 0.3s ease;
+}
+
+/* HOVER */
+
+.hero-stack img:hover {
+
+    transform:
+        scale(1.15)
+        translateY(-2px);
+
+    opacity: 1;
+}
+
+/* HOVER */
+
+.tech-item:hover {
+
+    transform: translateY(-5px);
+
+    background: rgba(255, 255, 255, 0.08);
+
+    border: 1px solid rgba(183, 223, 255, 0.12);
+}
+
+/* =========================
+   ABOUT SECTION
+========================= */
+
+#about {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* CONTAINER */
+
+.about-container {
+    max-width: 1100px;
+}
+
+/* TAG */
+
+.section-tag {
+    display: inline-block;
+
+    padding: 10px 18px;
+
+    border-radius: 999px;
+
+    background-color: rgba(183, 223, 255, 0.10);
+
+    border: 1px solid rgba(183, 223, 255, 0.20);
+
+    color: #b7dfff;
+
+    margin-bottom: 25px;
+
+    backdrop-filter: blur(10px);
+}
+
+/* TITULO */
+
+.about-container h2 {
+    font-size: 3.5rem;
+
+    line-height: 1.1;
+
+    max-width: 800px;
+
+    margin-bottom: 30px;
+}
+
+/* TEXTO */
+
+.about-description {
+    max-width: 750px;
+
+    font-size: 1.1rem;
+
+    line-height: 1.9;
+
+    color: #d0d0d0;
+
+    margin-bottom: 70px;
+}
+
+/* CARDS */
+
+.about-cards {
+    display: flex;
+    gap: 20px;
+
+    flex-wrap: wrap;
+}
+
+/* CARD */
+
+.about-card {
+    flex: 1;
+    min-width: 250px;  
+
+    padding: 30px;
+
+    border-radius: 28px;
+
+    background: rgba(255, 255, 255, 0.04);
+
+    backdrop-filter: blur(12px);
+
+    border: 1px solid rgba(255, 255, 255, 0.05);
+
+    transition: 0.4s ease;
+}
+
+/* HOVER */
+
+.about-card:hover {
+
+    transform: translateY(-8px);
+
+    background: rgba(183, 223, 255, 0.08);
+
+    border: 1px solid rgba(183, 223, 255, 0.12);
+}
+
+/* TITULO CARD */
+
+.about-card h3 {
+    margin-bottom: 15px;
+
+    font-size: 1.4rem;
+
+    color: #b7dfff;
+}
+
+/* TEXTO CARD */
+
+.about-card p {
+    color: #cfcfcf;
+
+    line-height: 1.7;
+}
+
+/* =========================
+   PORTFOLIO
+========================= */
+
+#portfolio {
+    display: flex;
+    justify-content: center;
+}
+
+/* CONTAINER */
+
+.portfolio-container {
+    width: 100%;
+    max-width: 1200px;
+}
+
+/* TITULO */
+
+.portfolio-container h2 {
+    font-size: 3.5rem;
+
+    max-width: 700px;
+
+    line-height: 1.1;
+
+    margin-bottom: 70px;
+}
+
+/* GRID */
+
+.projects-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(320px, 1fr));
+
+    gap: 25px;
+}
+
+/* CARD */
+
+.project-card {
+    overflow: hidden;
+
+    border-radius: 30px;
+
+    background: rgba(255, 255, 255, 0.04);
+
+    border: 1px solid rgba(255, 255, 255, 0.05);
+
+    backdrop-filter: blur(12px);
+
+    transition:
+        transform 0.4s ease,
+        background 0.4s ease,
+        border 0.4s ease;
+}
+
+/* HOVER CARD */
+
+.project-card:hover {
+
+    transform: translateY(-10px);
+
+    background: rgba(183, 223, 255, 0.06);
+
+    border: 1px solid rgba(183, 223, 255, 0.12);
+}
+
+/* IMAGEM */
+
+.project-image {
+    overflow: hidden;
+}
+
+.project-image img {
+    width: 100%;
+
+    height: 420px;
+
+    object-fit: cover;
+
+    transition: transform 0.6s ease;
+}
+
+/* ZOOM */
+
+.project-card:hover img {
+    transform: scale(1.05);
+}
+
+/* CONTEÚDO */
+
+.project-content {
+    padding: 28px;
+}
+
+/* CATEGORIA */
+
+.project-content span {
+    color: #b7dfff;
+
+    font-size: 0.9rem;
+
+    letter-spacing: 1px;
+}
+
+/* TITULO */
+
+.project-content h3 {
+    font-size: 1.7rem;
+
+    margin:
+        12px 0 20px;
+}
+
+/* LINK */
+
+.project-content a {
+    color: #dcefff;
+
+    transition: 0.3s ease;
+}
+
+/* HOVER LINK */
+
+.project-content a:hover {
+    color: #b7dfff;
+}
+
+/* =========================
+   CONTACT
+========================= */
+
+#contact {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+
+/* CONTAINER */
+
+.contact-container {
+    max-width: 700px;
+}
+
+/* TITULO */
+
+.contact-container h2 {
+
+    font-size: clamp(3rem, 6vw, 5rem);
+
+    line-height: 1.1;
+
+    margin-bottom: 50px;
+}
+
+/* ICONES */
+
+.contact-icons {
+
+    display: flex;
+    justify-content: center;
+
+    gap: 28px;
+}
+
+/* LINKS */
+
+.contact-icons a {
+
+    width: 72px;
+    height: 72px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: rgba(255, 255, 255, 0.04);
+
+    border: 1px solid rgba(255, 255, 255, 0.05);
+
+    backdrop-filter: blur(10px);
+
+    transition: 0.3s ease;
+}
+
+/* ÍCONES */
+
+.contact-icons img {
+
+    width: 32px;
+    height: 32px;
+
+    object-fit: contain;
+}
+
+/* HOVER */
+
+.contact-icons a:hover {
+
+    transform:
+        translateY(-6px)
+        scale(1.05);
+
+    background: rgba(183, 223, 255, 0.08);
+
+    border: 1px solid rgba(183, 223, 255, 0.15);
+
+    box-shadow:
+        0 0 25px rgba(183, 223, 255, 0.12);
+}
