@@ -668,3 +668,101 @@ header.shrink .nav-links a {
     box-shadow:
         0 0 25px rgba(183, 223, 255, 0.12);
 }
+
+/* =========================
+   ANIMAÇÕES
+========================= */
+
+/* ESTADO INICIAL */
+
+.reveal {
+
+    opacity: 0;
+
+    transform: translateY(60px);
+
+    transition:
+        opacity 1s ease,
+        transform 1s ease;
+}
+
+/* QUANDO APARECE */
+
+.reveal.active {
+
+    opacity: 1;
+
+    transform: translateY(0);
+}
+
+/* HERO ANIMATION */
+
+.hero-content h1 {
+
+    animation:
+        fadeUp 1.2s ease forwards;
+}
+
+.hero-content p {
+
+    opacity: 0;
+
+    animation:
+        fadeUp 1.2s ease forwards;
+
+    animation-delay: 0.3s;
+}
+
+/* KEYFRAMES */
+
+@keyframes fadeUp {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            translateY(40px);
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            translateY(0);
+    }
+}
+
+.hero-stack img {
+
+    animation:
+        floating 4s ease-in-out infinite;
+}
+
+@keyframes floating {
+
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+.hero-stack img:nth-child(2) {
+    animation-delay: 0.3s;
+}
+
+.hero-stack img:nth-child(3) {
+    animation-delay: 0.6s;
+}
+
+.hero-stack img:nth-child(4) {
+    animation-delay: 0.9s;
+}
